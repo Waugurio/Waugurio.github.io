@@ -1224,10 +1224,6 @@ section,
   object-fit: contain;
 }
 
-.skill-card:hover .skill-icon {
-  transform: scale(1.08);
-}
-
 .skill-card h5 {
   font-size: 15px;
   font-weight: 600;
